@@ -6,7 +6,7 @@ Canal oficial de distribuição dos APKs do NativeWorld Android, um motor 3D nat
 
 **[Baixar APK v0.2.2 — ARM64 e x86_64 (2,65 MB)](https://github.com/ThalisonBauerrr/NativeWorld-Releases/releases/download/v0.2.2/NativeWorld-0.2.2-universal.apk)**
 
-Correção da falha Java confirmada no Moto G54 ao acessar o controlador da janela antes da sua criação. Compilação, assinatura permanente e publicação verificadas. O teste do emulador roda em paralelo; a abertura no aparelho ainda precisa ser validada. Pode instalar por cima da v0.2.1 permanente; versões debug antigas podem exigir desinstalação após backup.
+Correção da falha Java confirmada no Moto G54 ao acessar o controlador da janela antes da sua criação. Compilação, assinatura permanente e publicação verificadas. O teste do emulador roda em paralelo; a abertura foi confirmada pelo proprietário no Moto G54 em 27/12/2026; testes de renderização e atualização permanecem pendentes. Pode instalar por cima da v0.2.1 permanente; versões debug antigas podem exigir desinstalação após backup.
 
 [Última versão](https://github.com/ThalisonBauerrr/NativeWorld-Releases/releases/latest) · [Verificação SHA-256 v0.2.2](https://github.com/ThalisonBauerrr/NativeWorld-Releases/releases/download/v0.2.2/SHA256SUMS.txt)
 
