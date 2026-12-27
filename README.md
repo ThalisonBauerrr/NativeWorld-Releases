@@ -2,11 +2,13 @@
 
 Canal oficial de distribuição dos APKs do NativeWorld Android, um motor 3D nativo experimental para Android.
 
-## Download
+## NativeWorld v0.2.1
 
-[Baixar a versão mais recente](https://github.com/ThalisonBauerrr/NativeWorld-Releases/releases/latest)
+**[Baixar APK v0.2.1 — ARM64 e x86_64 (2,65 MB)](https://github.com/ThalisonBauerrr/NativeWorld-Releases/releases/download/v0.2.1/NativeWorld-0.2.1-universal.apk)**
 
-A primeira versão assinada permanentemente (v0.2.1) está em preparação. O link acima ficará disponível após a publicação.
+[Última versão](https://github.com/ThalisonBauerrr/NativeWorld-Releases/releases/latest) · [Verificação SHA-256](https://github.com/ThalisonBauerrr/NativeWorld-Releases/releases/download/v0.2.1/SHA256SUMS.txt)
+
+Primeira versão com assinatura permanente. Compilação, assinatura e publicação verificadas; instalação e atualização em aparelho ainda precisam ser testadas. Se uma versão de teste anterior possuir uma assinatura diferente, faça backup dos dados e desinstale-a uma única vez antes de instalar a v0.2.1.
 
 ## Atualizações
 
